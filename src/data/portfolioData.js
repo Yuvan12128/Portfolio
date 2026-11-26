@@ -35,7 +35,7 @@ export const socialLinks = {
   email: {
     label: 'Email Me',
     shortLabel: 'Email',
-    address: 'yuvan.shankar@example.com',
+    address: 'yuvan12128@gmail.com',
   },
 };
 
