@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <circle cx="400" cy="190" r="175" stroke="#1d4ed8" stroke-opacity="0.08" stroke-width="1" />
+  <circle cx="400" cy="190" r="125" stroke="#1d4ed8" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="4 6" />
+  <path
+    d="M225 190 A175 175 0 0 1 575 190"
+    stroke="#1d4ed8"
+    stroke-opacity="0.16"
+    stroke-width="1.25"
+  />
+</svg>
