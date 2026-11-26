@@ -21,7 +21,7 @@ export const personalInfo = {
   copyrightYear: 2026,
 };
 
-export const trustStack = ['Java', 'React.js', 'Node.js', 'MySQL', 'Spring Boot'];
+export const trustStack = ['Java', 'React.js', 'MySQL', 'Spring Boot'];
 
 export const socialLinks = {
   github: {
