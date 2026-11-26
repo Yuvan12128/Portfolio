@@ -184,7 +184,7 @@ export const projectsData = [
       'Built to simplify attendance management through a centralized web application.',
     // Set liveUrl when deployed; leaves a clean fallback notice when empty.
     liveUrl: '',
-    githubUrl: 'https://github.com/yuvanshankar/student-attendance-management-system',
+    githubUrl: 'https://github.com/Yuvan12128/Roever-Pro-Frontend',
   },
 ];
 
