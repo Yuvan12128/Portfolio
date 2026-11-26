@@ -14,7 +14,7 @@ export const navLinks = [
 
 export const personalInfo = {
   monogram: 'YS',
-  name: 'YUVAN SHANKAR RAJA! ',
+  name: 'U! SHANKAR 👑 ',
   role: 'Java Full Stack Developer',
   tagline: 'Building modern web applications with Java, React.js, Node.js and AI.',
   currentCompanyLine: 'Web Developer · Graquant Private Limited',
